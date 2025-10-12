@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Ktor Quote Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+<header class="shell">
+    <h1>💬 Ktor Quote Dashboard</h1>
+    <div class="hint">
+        API: <code>api/quote/random</code> · <code>api/quotes</code> · <code>api/quotes/stream</code>
+    </div>
+</header>
+
+<main class="shell">
+    <section class="card">
+        <div class="quote">
+            <div id="quote" class="quote-text">Loading…</div>
+            <div id="author" class="quote-author"></div>
+        </div>
+
+        <div class="row">
+            <button id="btn" class="btn">New quote</button>
+            <div id="streamStatus" class="badge badge--red">stream: off</div>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+    </section>
+</main>
+
+<footer class="shell footer">
+    <small>Built with Ktor v3 • SSE demo</small>
+</footer>
+
+<!-- IMPORTANT: relative path so it works behind sub-paths -->
+<script src="script.js" type="module"></script>
+</body>
+</html>
